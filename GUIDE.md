@@ -1,4 +1,4 @@
-# ☕ Chez Lou v9 : guide pour ton iPhone
+# ☕ Chez Lou v10 : guide pour ton iPhone
 
 Tout se fait depuis ton téléphone. Le café tient dans un seul fichier : `index.html`.
 
@@ -15,6 +15,13 @@ Tout se fait depuis ton téléphone. Le café tient dans un seul fichier : `inde
 
 > ⚠️ Ne mets **jamais** ta clé Euler, ElevenLabs ou Spotify dans un fichier GitHub.
 > Tes clés se collent **uniquement** dans le café, sur ton téléphone.
+
+### 🕯️ Quoi de neuf en v10 (en bref)
+- **Café cosy** : vapeur au-dessus des tasses des clients, bougie sur le comptoir, lucioles derrière la vitrine la nuit, un cœur se dessine sur la buée au combo de 100 likes, le comptoir s'illumine pour les boissons légendaires et les gros cadeaux.
+- **Grands moments** : le bord de l'écran s'illumine, fêtes à 10, 25, 50… nouveaux abonnés et à 5, 10, 25… partages, « prend la tête du podium », heure de pointe annoncée quand la file est longue.
+- **Chat** : les @pseudos en doré, la commande en cours brille, 💎 des donateurs sur le podium.
+- **Fin du live** : nouvelle page « Le menu de ce soir » (les boissons servies) et la signature de Lou.
+- **Corrections** : un grand titre pouvait disparaître trop tôt quand deux s'enchaînaient, les textes trop longs sont coupés proprement, animations plus douces si ton iPhone a « Réduire les animations ».
 
 ### 💎 Quoi de neuf en v9 (en bref)
 - **Café qui vit en musique** : des notes ♪ sortent des enceintes, la carte musique respire au rythme, les lumières pulsent sur les grands moments, les Roses font tomber des pétales.
