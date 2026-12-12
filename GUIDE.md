@@ -6,14 +6,14 @@ Tout se fait depuis ton téléphone. Le café tient dans un seul fichier : `inde
 
 ## 1. Ton café en ligne
 
-Ton café est publié depuis la branche **gh-pages** de ton dépôt **Tiktok-Live**, à cette adresse :
-**https://peshawamohamednjt-lab.github.io/Tiktok-Live/**
+**Adresse du café :** https://peshawamohamednjt-lab.github.io/Tiktok-Live/
 
-- Ton code TikTok-Live-Connector, sur la branche `ts-rewrite`, n'est pas touché.
-- Si la page affiche « 404 », active Pages une fois : **Settings → Pages → Source : Deploy from a branch → Branch : gh-pages → / (root) → Save**. Attends ensuite 1 à 2 minutes.
-- Pour mettre le café à jour plus tard, remplace `index.html` dans la branche **gh-pages**.
+- Le code complet est rangé dans ton dépôt **Tiktok-Live-FR**.
+- La version en ligne est servie depuis la branche **gh-pages** de ton dépôt **Tiktok-Live**. Ton code TikTok-Live-Connector, sur `ts-rewrite`, n'est pas touché.
+- **Pour changer quelque chose**, ouvre une session Claude Code avec le dépôt **Tiktok-Live-FR** et dis ce que tu veux. Claude modifie, teste et remet en ligne.
+- *Optionnel :* pour avoir l'adresse `…github.io/Tiktok-Live-FR/`, passe Tiktok-Live-FR en **public** (Settings → General → Danger Zone → Change visibility). Active ensuite **Settings → Pages → Deploy from a branch → main → / (root) → Save**. Si tu changes d'adresse, change aussi la Redirect URI dans ton app Spotify.
 
-> ⚠️ Ne mets **jamais** ta clé Euler, ElevenLabs ou Spotify dans un fichier GitHub : tout y est public.
+> ⚠️ Ne mets **jamais** ta clé Euler, ElevenLabs ou Spotify dans un fichier GitHub.
 > Tes clés se collent **uniquement** dans le café, sur ton téléphone.
 
 ---

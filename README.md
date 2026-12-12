@@ -1,9 +1,7 @@
-# ☕ Chez Lou
+# ☕ Chez Lou : version en ligne
 
-Café 3D interactif pour les lives TikTok. La barista Lou lit les commentaires du chat, répond et prépare une boisson inventée pour chaque personne.
+Cette branche `gh-pages` sert uniquement le café en ligne : https://peshawamohamednjt-lab.github.io/Tiktok-Live/
 
-**Ouvrir le café :** https://peshawamohamednjt-lab.github.io/Tiktok-Live/
+Le code source et les mises à jour sont dans le dépôt **Tiktok-Live-FR**. Mode d'emploi : [GUIDE.md](GUIDE.md)
 
-Mode d'emploi complet : [GUIDE.md](GUIDE.md)
-
-> 🔒 Aucune clé n'est stockée ici. Les clés (Euler Stream, ElevenLabs, Spotify) se collent uniquement dans le café, sur le téléphone.
+> 🔒 Aucune clé n'est stockée ici. Les clés se collent uniquement dans le café, sur le téléphone.
