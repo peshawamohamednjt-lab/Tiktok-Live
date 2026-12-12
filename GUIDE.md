@@ -1,4 +1,4 @@
-# ☕ Chez Lou v6 : guide pour ton iPhone
+# ☕ Chez Lou v7 : guide pour ton iPhone
 
 Tout se fait depuis ton téléphone. Le café tient dans un seul fichier : `index.html`.
 
@@ -15,6 +15,14 @@ Tout se fait depuis ton téléphone. Le café tient dans un seul fichier : `inde
 
 > ⚠️ Ne mets **jamais** ta clé Euler, ElevenLabs ou Spotify dans un fichier GitHub.
 > Tes clés se collent **uniquement** dans le café, sur ton téléphone.
+
+### 🌟 Quoi de neuf en v7 (en bref)
+- **Belles transitions** : fondu en cercle avec le logo du café (lancement de l'attente, annulation, nouveau live), fondu doux à chaque changement de plan, reflet de lumière sur les grands moments, barre du haut qui arrive en cascade, podium qui glisse, tampon « SERVI ✓ » sur le ticket.
+- **Chat plus vivant** : 🌱 pour un premier message, bord doré pour ceux qui ont offert un cadeau, message en rose quand on parle de Lou, 🔥 quand le chat s'enflamme, 👑 au-dessus du plus gros donateur dans le café.
+- **Café vivant** : lune, nuages et étoile filante derrière la vitrine, plantes qui bougent, clochette de la porte, le chat qui saute au combo de 100 likes, **chaque Rose offerte va dans un vase** sur le comptoir (7 au plus).
+- **Heure ronde** annoncée en doré, **compte à rebours du nouvel an** le 31 décembre à minuit.
+- Écrans d'attente et de fin plus doux (lumières qui flottent, cœurs qui montent).
+- Corrections : bulles qui passaient au-dessus des sondages, chat et podium cachés pendant la roue, doublons de style supprimés, affichage sur ordinateur aligné.
 
 ### ✨ Quoi de neuf en v6 (en bref)
 
