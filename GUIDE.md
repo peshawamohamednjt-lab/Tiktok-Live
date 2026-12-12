@@ -16,6 +16,17 @@ Tout se fait depuis ton téléphone. Le café tient dans un seul fichier : `inde
 > ⚠️ Ne mets **jamais** ta clé Euler, ElevenLabs ou Spotify dans un fichier GitHub.
 > Tes clés se collent **uniquement** dans le café, sur ton téléphone.
 
+### ✨ Quoi de neuf en v6 (en bref)
+
+- **💬 Écran de chat** à gauche : chaque commentaire avec son état (⏳ n°2, ☕ en cours, ✅ servi).
+- **🚀 Lancement** : attente vivante (commandes, arrivées, likes), décompte géant des 10 dernières secondes, rideau, tampon néon « C'est ouvert ! » et feu d'artifice.
+- **🌙 Fin** : bouton **🔔 Dernière tournée**, puis rideau « merci », bouquet final et écran de fin en stories (stats, trophées, **album photo**, générique, prochain live).
+- **📸 Photos souvenirs** : Lou pose avec certains clients, un polaroïd se développe à l'écran.
+- **🎲 Boisson mystère** et **🎡 Roue des surprises** : deux jeux pour le chat, lancés depuis la régie (ou tout seuls).
+- **🎄 Noël** automatique en décembre : sapins, guirlandes, neige, bonnet pour Lou, boissons de saison.
+- **Café plus vivant et plus réaliste** : Lou essuie le comptoir et fait briller les verres, des passants marchent derrière la vitrine, machine à espresso en inox avec manomètres, vitrine à pâtisseries, horloge à l'heure réelle.
+- **Plus solide pour les longs lives** : la mémoire est libérée à chaque client qui repart.
+
 ---
 
 ## 2. Installer le café comme une app (obligatoire pour un live propre)
