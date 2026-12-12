@@ -24,7 +24,7 @@ Tout se fait depuis ton téléphone. Le café tient dans un seul fichier : `inde
 - **📸 Photos souvenirs** : Lou pose avec certains clients, un polaroïd se développe à l'écran.
 - **🎲 Boisson mystère** et **🎡 Roue des surprises** : deux jeux pour le chat, lancés depuis la régie (ou tout seuls).
 - **🎄 Noël** automatique en décembre : sapins, guirlandes, neige, bonnet pour Lou, boissons de saison.
-- **Café plus vivant et plus réaliste** : Lou essuie le comptoir et fait briller les verres, des passants marchent derrière la vitrine, machine à espresso en inox avec manomètres, vitrine à pâtisseries, horloge à l'heure réelle.
+- **Café plus vivant et plus réaliste** : Lou essuie le comptoir et fait briller les verres, des passants marchent derrière la vitrine sous des averses de pluie (de la neige en décembre), poussière dorée dans la lumière des lampes, petit filet de vapeur sur la machine, machine à espresso en inox avec manomètres, vitrine à pâtisseries, horloge à l'heure réelle.
 - **Plus solide pour les longs lives** : la mémoire est libérée à chaque client qui repart.
 
 ---
@@ -133,9 +133,11 @@ Presque tout est modifiable dans **Réglages** : le nom du café (enseigne en n�
 - Ce que fait Lou :
   - Elle **lit seulement les commentaires** à voix haute et y répond, puis prépare une boisson inventée pour la personne.
   - Les **cadeaux, likes, abonnements et partages** sont **visuels uniquement** : cartes animées, fête, feux d'artifice, néon arc-en-ciel, commande prioritaire, boisson rare ou légendaire… Lou ne les lit pas.
+  - **❤️ Combo de likes** : quand les likes arrivent en rafale, une pastille « ❤️ ×124 combo » grossit à droite, au-dessus des cœurs. Elle change de couleur à 100 (orange), 300 (violet) et 1000 (arc-en-ciel), et à chaque palier Lou lève les bras et des cœurs jaillissent.
+  - **👥 Paliers de spectateurs** : quand le live passe 20, 50, 100, 200, 300, 500 ou 1000 personnes (et plus), une carte « Vous êtes 100 au café ce soir » s'affiche avec des confettis, Lou applaudit, sans rien dire. Le record de spectateurs en même temps apparaît dans les stats de fin. Pour voir l'effet avant le live : régie → Live → Tester → **👥 Palier**.
   - Si un message ne contient que des emojis, il déclenche une réaction 3D au lieu d'une commande.
   - Quand il n'y a personne, elle vit sa vie : elle **essuie le comptoir**, **fait briller un verre**, danse, ou va **mixer aux platines** (la caméra la suit).
-  - Derrière la vitrine, des **passants** marchent dans la rue la nuit (parapluie, bonnet, chien, cadeau en décembre). Ce sont des ombres décoratives, pas des clients.
+  - Derrière la vitrine, des **passants** marchent dans la rue la nuit (parapluie, bonnet, chien, cadeau en décembre). Ce sont des ombres décoratives, pas des clients. Hors Noël, des averses de pluie passent dehors toutes seules (environ la moitié du temps) : gouttes qui glissent sur la vitre, passants sous leur parapluie.
   - Le décor est plus réaliste : machine à espresso en inox avec manomètres qui montent pendant l'extraction, moulin avec grains, sirops, vitrine à pâtisseries, horloge qui donne la vraie heure. Lou a un regard plus travaillé et un crayon dans son chignon.
 - **L'écran de chat** (à gauche) montre chaque commentaire en direct : avatar, pseudo en couleur, badge (👑 meilleur donateur, 💖 abonné du club, ⭐ habitué), et l'état de la commande (**⏳ n°2**, **☕ en cours**, **✅ servi**). Les cadeaux, abonnements, partages et arrivées y passent aussi en petites lignes colorées. Tant que personne n'a écrit, il invite à commenter. Quand Lou répond à quelqu'un, il ne garde que les 2 derniers messages pour laisser la place aux bulles. Tu peux le cacher dans **Réglages → Affichage du live**.
 - Le **premier client** servi a droit à son titre « Premier client » à l'écran.
