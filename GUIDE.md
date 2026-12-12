@@ -1,4 +1,4 @@
-# ☕ Chez Lou v5 : guide pour ton iPhone
+# ☕ Chez Lou v6 : guide pour ton iPhone
 
 Tout se fait depuis ton téléphone. Le café tient dans un seul fichier : `index.html`.
 
@@ -64,7 +64,7 @@ Les spectateurs voient seulement l'effet : le vinyle s'arrête ou repart, le tit
 
 ### ✋ La mini-régie (appui long d'1 seconde)
 
-Pendant le live, l'appui long ouvre une **petite barre de 2 lignes en bas de l'écran**. Elle contient ⏮ ⏯ ⏭, Fête, Cœurs, Pause ou Reprendre, Terminer (2 appuis pour confirmer), ⚙️ Régie et ✕.
+Pendant le live, l'appui long ouvre une **petite barre de 2 lignes en bas de l'écran**. Elle contient ⏮ ⏯ ⏭, Fête, Cœurs, Pause ou Reprendre, 🔔 Tournée (dernière tournée), Terminer (2 appuis pour confirmer), ⚙️ Régie et ✕.
 
 - Elle est placée là où les **commentaires TikTok** la recouvrent chez les spectateurs.
 - Elle **se ferme toute seule** au bout de 8 secondes (la petite barre colorée en haut montre le temps qui reste), ou dès que tu touches le café.
@@ -75,7 +75,7 @@ Pendant le live, l'appui long ouvre une **petite barre de 2 lignes en bas de l'�
 Le bouton ⚙️ de la mini-régie (ou l'appui long avant le live) ouvre la grande régie. Elle **se voit sur le live** : sers-t'en pour tout régler **avant** de lancer.
 
 Elle a **4 onglets** :
-- **🎬 Live** : l'état du café, le gros bouton de l'étape suivante, la musique, les effets, Sondages, Caméra, Tester, et le rappel des gestes secrets.
+- **🎬 Live** : l'état du café, le gros bouton de l'étape suivante (avec 🔔 Dernière tournée pendant le live), la musique, les 12 effets (Fête, Confettis, Feu d'artifice, Neige, Happy hour, Lou danse, Néon, Coucou, Cœurs, Bravo, Paillettes, Noël), Sondages, Caméra, Tester, et le rappel des gestes secrets.
 - **🎧 Musique** : la source (Radio, Mes sons, Spotify, Autre app), le lecteur, les volumes et les pads DJ.
 - **💬 Chat et voix** : connexion au chat TikTok, ce que fait Lou, sa voix, la file d'attente.
 - **⚙️ Réglages** : écran d'attente, nom et textes, affichage, caméra, accès (gestes, mini-régie), télécommande, sauvegarde.
@@ -104,8 +104,10 @@ Presque tout est modifiable dans **Réglages** : le nom du café (enseigne en n�
    - Attends le message 🟢 « Chat TikTok connecté ».
 3. Choisis la musique (section 7).
 4. Appuie sur **⏳ Lancer l'attente · 10 min**.
-   - Un **compte à rebours de 10 minutes** s'affiche, avec le lecteur vinyle de la musique en cours.
-   - À **0**, le café **s'ouvre tout seul** (rideau qui monte, néons, caméra qui entre).
+   - Un **compte à rebours de 10 minutes** s'affiche devant la façade, avec le lecteur vinyle de la musique en cours.
+   - L'écran d'attente **vit tout seul** : nombre de commandes déjà passées (avec les avatars), nombre de personnes arrivées, likes, et une ligne qui alterne les astuces et les arrivées (« 👋 Léa vient d'arriver », « 💌 Hugo a déjà commandé »).
+   - Les **10 dernières secondes** s'affichent en très grand au milieu de l'écran, avec un cercle de couleur et la caméra qui s'approche de la façade.
+   - À **0**, le café **s'ouvre tout seul** : le néon grésille, le rideau monte, un tampon néon **« C'est ouvert ! »** apparaît avec un feu d'artifice au-dessus de l'enseigne, puis la caméra entre dans le café.
    - Pour ajouter ou enlever une minute, ou ouvrir tout de suite : **appui long** → mini-régie.
    - Pour changer la durée (1 à 30 min) ou couper l'ouverture automatique : **Réglages → Écran d'attente**.
 5. Dans TikTok, lance ton **LIVE** en **partage d'écran** (Diffusion de l'écran iOS) avec le son de l'appareil.
@@ -121,13 +123,39 @@ Presque tout est modifiable dans **Réglages** : le nom du café (enseigne en n�
   - Elle **lit seulement les commentaires** à voix haute et y répond, puis prépare une boisson inventée pour la personne.
   - Les **cadeaux, likes, abonnements et partages** sont **visuels uniquement** : cartes animées, fête, feux d'artifice, néon arc-en-ciel, commande prioritaire, boisson rare ou légendaire… Lou ne les lit pas.
   - Si un message ne contient que des emojis, il déclenche une réaction 3D au lieu d'une commande.
-  - Quand il n'y a personne, elle va de temps en temps **mixer aux platines** (la caméra la suit).
+  - Quand il n'y a personne, elle vit sa vie : elle **essuie le comptoir**, **fait briller un verre**, danse, ou va **mixer aux platines** (la caméra la suit).
+  - Derrière la vitrine, des **passants** marchent dans la rue la nuit (parapluie, bonnet, chien, cadeau en décembre). Ce sont des ombres décoratives, pas des clients.
+  - Le décor est plus réaliste : machine à espresso en inox avec manomètres qui montent pendant l'extraction, moulin avec grains, sirops, vitrine à pâtisseries, horloge qui donne la vraie heure. Lou a un regard plus travaillé et un crayon dans son chignon.
+- **L'écran de chat** (à gauche) montre chaque commentaire en direct : avatar, pseudo en couleur, badge (👑 meilleur donateur, 💖 abonné du club, ⭐ habitué), et l'état de la commande (**⏳ n°2**, **☕ en cours**, **✅ servi**). Les cadeaux, abonnements, partages et arrivées y passent aussi en petites lignes colorées. Tant que personne n'a écrit, il invite à commenter. Quand Lou répond à quelqu'un, il ne garde que les 2 derniers messages pour laisser la place aux bulles. Tu peux le cacher dans **Réglages → Affichage du live**.
+- Le **premier client** servi a droit à son titre « Premier client » à l'écran.
 - **Sondages** : 9 sondages prêts avec de vrais effets (couleur du néon, accessoire de Lou, fête, musique…), ou un sondage perso. Les gens votent en écrivant **1, 2, 3 ou 4** dans le chat.
+- **🎲 Boisson mystère** (régie → Sondages) : une carte montre 3 indices en emojis (par exemple ☕ + 🍮 + 🥛 = ?). Le premier qui écrit le bon nom dans le chat gagne : confettis, son nom sur la carte, et sa commande passe en priorité. Au bout de 60 secondes, la réponse s'affiche. Si les sondages automatiques sont activés, le café lance parfois une boisson mystère tout seul.
+- **🎡 Roue des surprises** (régie → Sondages, ou automatique pour un cadeau de 20 à 98 💎) : une grande roue colorée tourne au milieu de l'écran et tombe sur une surprise : fête 🪩, néon arc-en-ciel 🌈, Lou qui danse 💃, neige ❄️, feu d'artifice 🎆, boisson légendaire 👑 pour la personne qui a offert le cadeau, confettis 🎊 ou happy hour ⏰ de 30 secondes. C'est uniquement visuel : Lou ne parle pas.
+- **📸 Photos souvenirs** : après certains services (le premier client, les boissons rares, les habitués, les donateurs, et parfois au hasard quand la file est courte), la caméra cadre le client avec Lou derrière lui. Tous les deux font coucou, un flash, et un **polaroïd** se développe à droite de l'écran avec le pseudo. Les 9 dernières photos reviennent à la fin dans la page **Album**. Tu peux l'arrêter dans **Réglages → Caméra et qualité → Photos souvenirs** (elles sont aussi coupées si la caméra automatique est coupée).
+- **Habitués** : Lou reconnaît les personnes déjà servies (« Re-coucou ! ») et se souvient parfois de leur dernière boisson. Sur l'écran d'attente, les habitués de la semaine sont remerciés.
 - **Pause** : écran « Petite pause » animé, avec le vinyle. Les messages restent dans la file. Puis **Reprendre**.
-- **Terminer le live** : Lou dit au revoir, la caméra sort du café et le rideau descend. L'écran de fin affiche ton message, les stats (boissons, likes, cadeaux, abonnés, durée), les trophées et la musique.
+- **🔔 Dernière tournée** (grande régie ou mini-régie) : les clochettes sonnent, un titre annonce « 1 minute pour passer ta dernière commande », et l'en-tête du chat affiche le temps qui reste. À la fin de la minute, les nouveaux messages s'affichent toujours mais ne passent plus commande. Lou termine les commandes en attente, puis **le live se termine tout seul**. C'est la façon la plus propre de finir.
+- **Terminer le live** : Lou dit au revoir, la caméra sort du café, le rideau descend (il affiche « merci ✦ à très vite ») et un bouquet final éclate au-dessus de l'enseigne.
+- **L'écran de fin** tourne tout seul comme des stories (petites barres en haut) :
+  1. **Ce soir** : boissons, likes, cadeaux, abonnés, partages et visiteurs, qui comptent de 0 jusqu'au total.
+  2. **Trophées** : mécène du café, champion des likes, meilleure tchatche, ambassadeur (partages), premier café servi.
+  3. **Album** : les polaroïds de la soirée (voir « Photos souvenirs »), qui se posent un par un.
+  4. **Générique** : les pseudos de tout le monde défilent comme au cinéma, avec leur boisson.
+  5. **À bientôt** : la date de ton **prochain live** (à écrire dans **Réglages → Nom et textes → Prochain live**, par exemple « Demain · 21h ») et « Abonne-toi pour ne rien rater ».
 - **Nouveau live** : remet tout à zéro pour la prochaine fois.
 
 Il n'y a **pas de démo** : aucun faux client n'arrive tout seul. Les boutons **Tester** servent à vérifier un effet avant le live ; ils disparaissent dès que le vrai chat arrive.
+
+### 🎄 Le café de Noël
+
+En **décembre** (et jusqu'au 6 janvier), le café se décore tout seul :
+- un grand sapin avec des cadeaux, un petit sapin sur le comptoir, une guirlande lumineuse sous le comptoir, une couronne dans la fenêtre, des chaussettes, et la neige qui tombe derrière la fenêtre ;
+- dehors : guirlande guinguette au-dessus de l'enseigne, sapins enneigés devant la vitrine, neige qui tombe et neige au sol, couronne sur la porte ;
+- **Lou porte un bonnet de Père Noël** ;
+- le néon affiche « joyeux noël ✦ good vibes », le rideau « joyeux noël ✦ à ce soir », et Lou propose souvent des **boissons de saison** (pain d'épices, flocon vanille-cannelle…) ;
+- l'effet **🎄 Noël** de la régie fait tomber la neige, voler flocons et cadeaux, avec des clochettes.
+
+Pour le forcer ou le couper : **Réglages → Affichage du live → Décor de Noël** (Auto, Toujours, Jamais).
 
 ---
 
