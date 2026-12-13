@@ -67,6 +67,10 @@ L'app de l'écran d'accueil et Safari ne partagent pas leurs réglages. Pour év
 - Pause, « problème technique » et fin du live sont dans la mini-régie, section écrans.
 - Rien n'est annoncé (cadeaux, abonnés, likes, partages) pendant l'attente, l'ouverture, la pause, le problème technique et la fin. Tout est compté en silence, et un seul merci groupé s'affiche au retour.
 - **Contrôle à l'entrée** : quand un spectateur demande à entrer (« je peux entrer ? », « Nasdas ouvre »…), sa bulle s'affiche avec tout son message, puis sa fausse carte d'identité avec sa photo TikTok, puis le tampon **ACCEPTÉ** ou **REFUSÉ**. En 3D, son invité entre dans la villa ou repart. S'il tape « wallah » après un refus, il a une 2e chance.
+- **En haut au milieu**, une petite pastille **EN LIVE** avec un point rouge qui clignote.
+- **Toutes les 5 minutes**, au milieu de l'écran : l'invitation « Écrivez ce que vous voulez dans le chat pour pouvoir rentrer » avec les **Règles de La Baraka**, puis le mot du **Gérant de La Baraka** (ton pseudo et ta photo). Un seul message à la fois. Réglage : « Message « Écrivez dans le chat » + règles de La Baraka 📜 ».
+- **Carte « Gérant de La Baraka »** à droite, sous les likes : ton @pseudo (celui des réglages) et ta photo. La photo TikTok est reprise toute seule quand le chat la donne ; tu peux aussi en choisir une dans les réglages (« Ta photo pour la carte Gérant » → « 📷 Choisir une photo », « Retirer » pour l’enlever).
+- **Favoris de la mini-régie** : appui long d'environ une demi-seconde sur un bouton pour l'ajouter dans l'onglet ⭐ (6 au plus) ; appui long sur un favori pour le retirer. Lâcher le doigt ne lance rien.
 - Le **mode d'emploi illustré** (tous les boutons expliqués) est dans `baraka/recap/recap.html`.
 
 ## 5. Ce qui n'a pas pu être vérifié avant la mise en ligne
