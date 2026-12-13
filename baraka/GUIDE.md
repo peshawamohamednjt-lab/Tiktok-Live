@@ -1,0 +1,69 @@
+# La Baraka : guide sur iPhone
+
+La Baraka, c'est ta pool party de nuit dans une villa. Les trois personnages parlent avec le chat de ton live TikTok :
+- **Nasdas**, le videur ;
+- **DJ Agoniser** ;
+- **Barman Ripou**.
+
+Chaque cadeau déclenche un effet en 3D.
+
+**Adresse : https://peshawamohamednjt-lab.github.io/Tiktok-Live/baraka/**
+
+Chez Lou reste à son adresse habituelle : les deux jeux sont séparés.
+
+## 1. L'installer comme une app (plein écran)
+1. Ouvre l'adresse dans **Safari**.
+2. Touche le bouton **Partager** (le carré avec la flèche).
+3. Choisis **« Sur l'écran d'accueil »**, puis **Ajouter**.
+4. Lance La Baraka depuis l'icône au palmier : la page est alors en plein écran, sans les barres de Safari.
+
+## 2. Les réglages (la première fois)
+L'écran des réglages s'ouvre tout seul.
+- **📱 TikTok** :
+  - écris ton pseudo TikTok ;
+  - touche le bouton de la clé et **colle toi-même ta clé Euler Stream**. Ne la donne jamais à personne, pas même dans une conversation.
+- **🎙️ Les voix** :
+  - par défaut, ce sont les voix du téléphone ;
+  - pour de plus belles voix, colle ta clé ElevenLabs, puis choisis une voix pour chaque personnage.
+- **🎧 Spotify** :
+  1. Va sur **developer.spotify.com/dashboard** et ouvre ton app.
+  2. Dans **Redirect URIs**, ajoute exactement : `https://peshawamohamednjt-lab.github.io/Tiktok-Live/baraka/`
+     - C'est une nouvelle adresse : celle de Chez Lou ne marche pas ici.
+     - Le bouton « Copier » de l'écran la copie pour toi.
+  3. Colle le **Client ID** de ton app dans la case, puis touche **Connecter Spotify** et accepte.
+  4. Rappel des règles de Spotify : le compte qui a créé l'app doit être Premium, et chaque compte utilisé doit être ajouté dans « User Management ».
+- **🌴 La soirée** :
+  - durée de l'attente (5, 10 ou 15 min) ;
+  - mode Noël (Auto, Oui ou Non) ;
+  - qualité de l'image : prends **Éco** pour les longs lives, le téléphone chauffe moins.
+
+### Récupérer les réglages de Chez Lou
+L'app de l'écran d'accueil et Safari ne partagent pas leurs réglages. Pour éviter de tout recoller :
+1. Dans Chez Lou, ouvre la régie et touche **« Copier mon code »**.
+2. Dans La Baraka, section **🔐 Changer d'appareil**, touche **« Coller un code »**, colle, puis **Importer**.
+
+⚠️ Ce code contient tes clés : ne l'envoie à personne et ne l'affiche jamais pendant un live.
+
+## 3. Le son
+- **Laisse le bouton sur le côté de l'iPhone en mode sonnerie, pas en silencieux.** En mode silencieux, iOS coupe les voix des personnages et les bruitages.
+- Spotify continue de jouer. Quand un personnage parle, sa musique baisse si Spotify l'accepte : sur iPhone, il refuse parfois de changer le volume.
+- Touche l'écran une fois au début : iOS n'autorise le son qu'après un premier toucher.
+
+## 4. Pendant le live
+- **🚀 Lancer l'attente** affiche l'écran « La soirée commence dans… ». Le live s'ouvre tout seul à la fin du compte à rebours.
+- **Appui long d'1 seconde** n'importe où : la **mini-régie** s'ouvre en bas de l'écran, avec écrans, caméra, personnages, effets, évènements, musique et tests. Elle se referme seule.
+- **Glisser vers la droite ou la gauche** : morceau suivant ou précédent.
+- **Glisser vers le haut ou le bas** : volume de la musique.
+- Ces gestes n'affichent rien à l'écran : tes spectateurs ne voient pas que tu pilotes.
+- Les boutons **Tester** de la mini-régie envoient de faux évènements (marqués 🧪). Ils disparaissent quand le live s'ouvre.
+- Pause, « problème technique » et fin du live sont dans la mini-régie, section écrans.
+
+## 5. Ce qui n'a pas pu être vérifié avant la mise en ligne
+Les tests ont tourné sur un ordinateur, sans téléphone et sans tes clés. À vérifier lors d'un premier essai :
+- la fluidité et la chaleur sur ton iPhone ;
+- le vrai chat TikTok avec ta clé ;
+- Spotify ;
+- les voix ElevenLabs ;
+- le son en mode sonnerie.
+
+Fais un essai d'une dizaine de minutes avant un vrai live. Si le téléphone chauffe, passe la qualité en **Éco**.
