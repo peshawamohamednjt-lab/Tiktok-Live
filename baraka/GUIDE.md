@@ -83,6 +83,7 @@ L'app de l'écran d'accueil et Safari ne partagent pas leurs réglages. Pour év
   - les grands paliers de likes ne se ressemblent plus (mousse qui monte, coupure de courant, confettis…) ;
   - un nouveau Top VIP gare sa décapotable au parking, avec son pseudo sur la plaque ; un mur d'eau affiche le pseudo des beaux cadeaux ; la boule à facettes géante descend pour les très grands moments ;
   - les personnages ont une humeur (petite jauge sur leur étiquette), dansent, jouent de petites scènes entre eux quand le chat est calme. Ripou part parfois en pause kebab (Kader le remplace) et fait un selfie avec le nouveau Top VIP ; au fil des heures, cravate défaite et lunettes LED ;
+  - **Constructions de la soirée** : tous les 1 000 ❤️, une pièce du toboggan géant tombe du ciel (panneau « n / 10 ») ; à 10/10, les trois personnages descendent dans la piscine (Nasdas a peur de l'eau). Une statue dorée montre le top donateur. Un photomaton fait une bande de 3 photos avec un pseudo. Pour un beau cadeau, Ripou monte une pyramide de champagne (elle tombe parfois). Coco le perroquet répète de temps en temps un mot du chat, dans une bulle (filtré) ;
   - quand au moins 3 personnes envoient le même emoji (💃 🔥 🕺 ❤️ 🙌 👏), toute la piste danse ensemble.
 - Le **mode d'emploi illustré** (tous les boutons expliqués) est dans `baraka/recap/recap.html`.
 
