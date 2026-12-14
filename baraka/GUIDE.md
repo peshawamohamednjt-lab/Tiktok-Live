@@ -43,7 +43,12 @@ L'écran des réglages s'ouvre tout seul.
   - durée de l'attente (5, 10 ou 15 min) ;
   - mode Noël (Auto, Oui ou Non) ;
   - effets automatiques : **Calme**, **Normal** ou **Fou** (il se passe toujours quelque chose, même quand le chat est calme) ;
-  - qualité de l'image : prends **Éco** pour les longs lives, le téléphone chauffe moins.
+  - qualité de l'image : prends **Éco** pour les longs lives, le téléphone chauffe moins ;
+  - **décor de saison** (Auto, Nouvel an, Valentin, Été, Halloween, Noël ou Non) et **soirée à thème** (Blanche, Fluo, Tropicale, Années 2000) : couleurs des lumières, ballons et tenues des trois personnages ;
+  - **durée prévue du live** (2 à 6 h) : le ciel avance pendant le live, du début de nuit jusqu'à la lueur avant l'aube ;
+  - **basses qui vibrent** : les enceintes, les verres et l'eau bougent un peu au rythme (jamais l'écran ni les boutons) ;
+  - **cagnotte de la villa** : un objectif commun de diamants (500 à 10 000, ou Non), avec une petite jauge en haut à droite ;
+  - **dédicaces** : un spectateur écrit « dédi » suivi de son message, qui passe sur l'écran géant avec son pseudo. Les gros mots, liens et numéros sont filtrés.
 
 ### Récupérer les réglages de Chez Lou
 L'app de l'écran d'accueil et Safari ne partagent pas leurs réglages. Pour éviter de tout recoller :
@@ -71,6 +76,14 @@ L'app de l'écran d'accueil et Safari ne partagent pas leurs réglages. Pour év
 - **Toutes les 5 minutes**, au milieu de l'écran : l'invitation « Écrivez ce que vous voulez dans le chat pour pouvoir rentrer » avec les **Règles de La Baraka**, puis le mot du **Gérant de La Baraka** (ton pseudo et ta photo). Un seul message à la fois. Réglage : « Message « Écrivez dans le chat » + règles de La Baraka 📜 ».
 - **Carte « Gérant de La Baraka »** à droite, sous les likes : ton @pseudo (celui des réglages) et ta photo. La photo TikTok est reprise toute seule quand le chat la donne ; tu peux aussi en choisir une dans les réglages (« Ta photo pour la carte Gérant » → « 📷 Choisir une photo », « Retirer » pour l’enlever).
 - **Favoris de la mini-régie** : appui long d'environ une demi-seconde sur un bouton pour l'ajouter dans l'onglet ⭐ (6 au plus) ; appui long sur un favori pour le retirer. Lâcher le doigt ne lance rien.
+- **Mini-régie, nouveaux onglets** : 🎨 **Décor** (thème, saison, ciel, lasers, basses, fête au max) ; dans 🎭 **Personnages**, les danses, la danse synchro, les petites scènes, la pause kebab, le selfie VIP et la fin de soirée ; dans 🎥 **Caméra**, le **Toit** (jacuzzi) et le **Parking**.
+- **Ce qui arrive tout seul** (rien à toucher) :
+  - le même cadeau envoyé 5, 10, 15 fois de suite donne un effet plus gros, avec « x5 COMBO » ;
+  - entre 200 et 999 💎, un jet-ski traverse la piscine avec le pseudo ; les très gros cadeaux font pleuvoir les billets de Ripou ;
+  - les grands paliers de likes ne se ressemblent plus (mousse qui monte, coupure de courant, confettis…) ;
+  - un nouveau Top VIP gare sa décapotable au parking, avec son pseudo sur la plaque ; un mur d'eau affiche le pseudo des beaux cadeaux ; la boule à facettes géante descend pour les très grands moments ;
+  - les personnages ont une humeur (petite jauge sur leur étiquette), dansent, jouent de petites scènes entre eux quand le chat est calme. Ripou part parfois en pause kebab (Kader le remplace) et fait un selfie avec le nouveau Top VIP ; au fil des heures, cravate défaite et lunettes LED ;
+  - quand au moins 3 personnes envoient le même emoji (💃 🔥 🕺 ❤️ 🙌 👏), toute la piste danse ensemble.
 - Le **mode d'emploi illustré** (tous les boutons expliqués) est dans `baraka/recap/recap.html`.
 
 ## 5. Ce qui n'a pas pu être vérifié avant la mise en ligne
